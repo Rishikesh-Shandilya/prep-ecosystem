@@ -1,9 +1,7 @@
 export interface EmptyStateProps {
+  title: string
 
-  title: string;
+  description?: string
 
-  description?: string;
-
-  action?: React.ReactNode;
-
+  action?: React.ReactNode
 }

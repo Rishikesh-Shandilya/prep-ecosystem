@@ -1,11 +1,6 @@
-import type{
-  SelectProps
-}
-from "./types";
-
+import type { SelectProps } from "./types"
 
 export default function Select({
-
   label,
 
   options,
@@ -13,11 +8,8 @@ export default function Select({
   value,
 
   onChange
-
 }: SelectProps) {
-
   return (
-
     <div
       className="
         flex
@@ -25,36 +17,20 @@ export default function Select({
         gap-2
       "
     >
-
-      {
-
-        label && (
-
-          <label
-            className="
+      {label && (
+        <label
+          className="
               text-sm
               font-medium
             "
-          >
-
-            {label}
-
-          </label>
-
-        )
-
-      }
+        >
+          {label}
+        </label>
+      )}
 
       <select
-
         value={value}
-
-        onChange={(e) =>
-          onChange(
-            e.target.value
-          )
-        }
-
+        onChange={(e) => onChange(e.target.value)}
         className="
           h-12
 
@@ -69,33 +45,13 @@ export default function Select({
 
           text-sm
         "
-
       >
-
-        {
-
-          options.map((option) => (
-
-            <option
-
-              key={option.value}
-
-              value={option.value}
-
-            >
-
-              {option.label}
-
-            </option>
-
-          ))
-
-        }
-
+        {options.map((option) => (
+          <option key={option.value} value={option.value}>
+            {option.label}
+          </option>
+        ))}
       </select>
-
     </div>
-
-  );
-
+  )
 }

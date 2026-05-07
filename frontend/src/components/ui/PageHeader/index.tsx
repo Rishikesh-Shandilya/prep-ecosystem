@@ -1,21 +1,13 @@
-import type{
-  PageHeaderProps
-}
-from "./types";
-
+import type { PageHeaderProps } from "./types"
 
 export default function PageHeader({
-
   title,
 
   description,
 
   actions
-
 }: PageHeaderProps) {
-
   return (
-
     <div
       className="
         flex
@@ -27,45 +19,29 @@ export default function PageHeader({
         lg:justify-between
       "
     >
-
       <div>
-
         <h1
           className="
             text-3xl
             font-bold
           "
         >
-
           {title}
-
         </h1>
 
-        {
-
-          description && (
-
-            <p
-              className="
+        {description && (
+          <p
+            className="
                 mt-2
                 text-slate-400
               "
-            >
-
-              {description}
-
-            </p>
-
-          )
-
-        }
-
+          >
+            {description}
+          </p>
+        )}
       </div>
 
       {actions}
-
     </div>
-
-  );
-
+  )
 }

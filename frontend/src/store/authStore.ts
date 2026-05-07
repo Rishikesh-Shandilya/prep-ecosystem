@@ -1,75 +1,43 @@
-import { create }
-from "zustand";
+import { create } from "zustand"
 
-import type {
-  User
-}
-from "../types/auth";
-
+import type { User } from "../types/auth"
 
 interface AuthState {
+  user: User | null
 
-  user: User | null;
+  token: string | null
 
-  token: string | null;
+  setAuth: (user: User, token: string) => void
 
-  setAuth: (
-    user: User,
-    token: string
-  ) => void;
-
-  logout: () => void;
-
+  logout: () => void
 }
 
+export const useAuthStore = create<AuthState>((set) => ({
+  user: null,
 
-export const useAuthStore =
-  create<AuthState>((set) => ({
+  token: null,
 
-    user: null,
+  setAuth: (user, token) => {
+    localStorage.setItem("token", token)
 
-    token: null,
+    localStorage.setItem("user", JSON.stringify(user))
 
-    setAuth: (user, token) => {
+    set({
+      user,
 
-      localStorage.setItem(
-        "token",
-        token
-      );
+      token
+    })
+  },
 
-      localStorage.setItem(
-        "user",
-        JSON.stringify(user)
-      );
+  logout: () => {
+    localStorage.removeItem("token")
 
-      set({
+    localStorage.removeItem("user")
 
-        user,
+    set({
+      user: null,
 
-        token
-
-      });
-
-    },
-
-    logout: () => {
-
-      localStorage.removeItem(
-        "token"
-      );
-
-      localStorage.removeItem(
-        "user"
-      );
-
-      set({
-
-        user: null,
-
-        token: null
-
-      });
-
-    }
-
-  }));
+      token: null
+    })
+  }
+}))

@@ -1,21 +1,13 @@
-import type{
-  EmptyStateProps
-}
-from "./types";
-
+import type { EmptyStateProps } from "./types"
 
 export default function EmptyState({
-
   title,
 
   description,
 
   action
-
 }: EmptyStateProps) {
-
   return (
-
     <div
       className="
         flex
@@ -37,58 +29,36 @@ export default function EmptyState({
         text-center
       "
     >
-
       <h3
         className="
           text-2xl
           font-semibold
         "
       >
-
         {title}
-
       </h3>
 
-      {
-
-        description && (
-
-          <p
-            className="
+      {description && (
+        <p
+          className="
               mt-3
               max-w-md
               text-slate-400
             "
-          >
+        >
+          {description}
+        </p>
+      )}
 
-            {description}
-
-          </p>
-
-        )
-
-      }
-
-      {
-
-        action && (
-
-          <div
-            className="
+      {action && (
+        <div
+          className="
               mt-6
             "
-          >
-
-            {action}
-
-          </div>
-
-        )
-
-      }
-
+        >
+          {action}
+        </div>
+      )}
     </div>
-
-  );
-
+  )
 }

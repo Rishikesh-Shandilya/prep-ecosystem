@@ -1,13 +1,8 @@
-import clsx from "clsx";
+import clsx from "clsx"
 
-import type{
-  TextareaProps
-}
-from "./types";
-
+import type { TextareaProps } from "./types"
 
 export default function Textarea({
-
   label,
 
   error,
@@ -15,11 +10,8 @@ export default function Textarea({
   className,
 
   ...props
-
 }: TextareaProps) {
-
   return (
-
     <div
       className="
         flex
@@ -27,30 +19,19 @@ export default function Textarea({
         gap-2
       "
     >
-
-      {
-
-        label && (
-
-          <label
-            className="
+      {label && (
+        <label
+          className="
               text-sm
               font-medium
             "
-          >
-
-            {label}
-
-          </label>
-
-        )
-
-      }
+        >
+          {label}
+        </label>
+      )}
 
       <textarea
-
         className={clsx(
-
           `
             min-h-[120px]
             w-full
@@ -77,34 +58,20 @@ export default function Textarea({
           `,
 
           className
-
         )}
-
         {...props}
-
       />
 
-      {
-
-        error && (
-
-          <p
-            className="
+      {error && (
+        <p
+          className="
               text-sm
               text-danger
             "
-          >
-
-            {error}
-
-          </p>
-
-        )
-
-      }
-
+        >
+          {error}
+        </p>
+      )}
     </div>
-
-  );
-
+  )
 }

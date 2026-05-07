@@ -1,16 +1,8 @@
-import {
-  Bell,
-  Search
-}
-from "lucide-react";
-
+import { Bell, Search } from "lucide-react"
 
 export default function Navbar() {
-
   return (
-
     <header
-
       className="
         sticky
         top-0
@@ -32,9 +24,7 @@ export default function Navbar() {
 
         lg:px-8
       "
-
     >
-
       <div
         className="
           flex
@@ -42,7 +32,6 @@ export default function Navbar() {
           gap-3
         "
       >
-
         <div
           className="
             flex
@@ -60,24 +49,18 @@ export default function Navbar() {
             py-2
           "
         >
-
           <Search size={18} />
 
           <input
-
             placeholder="
               Search topics...
             "
-
             className="
               bg-transparent
               text-sm
             "
-
           />
-
         </div>
-
       </div>
 
       <button
@@ -94,13 +77,8 @@ export default function Navbar() {
           p-3
         "
       >
-
         <Bell size={18} />
-
       </button>
-
     </header>
-
-  );
-
+  )
 }

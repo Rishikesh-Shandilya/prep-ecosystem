@@ -1,68 +1,43 @@
-import {
+import { BarChart3, BookOpen, Brain, Flame } from "lucide-react"
 
-  BookOpen,
-
-  Brain,
-
-  BarChart3,
-
-  Flame
-
-} from "lucide-react";
-
-import Card
-from "../../../../components/ui/Card";
-
+import Card from "../../../../components/ui/Card"
 
 const stats = [
-
   {
-
     label: "Topics Completed",
 
     value: "124",
 
     icon: BookOpen
-
   },
 
   {
-
     label: "Revision Due",
 
     value: "18",
 
     icon: Brain
-
   },
 
   {
-
     label: "Study Streak",
 
     value: "12 Days",
 
     icon: Flame
-
   },
 
   {
-
     label: "Completion Rate",
 
     value: "67%",
 
     icon: BarChart3
-
   }
-
-];
-
+]
 
 export default function StatsGrid() {
-
   return (
-
     <div
       className="
         grid
@@ -72,57 +47,41 @@ export default function StatsGrid() {
         xl:grid-cols-4
       "
     >
+      {stats.map((stat) => {
+        const Icon = stat.icon
 
-      {
-
-        stats.map((stat) => {
-
-          const Icon =
-            stat.icon;
-
-          return (
-
-            <Card
-              key={stat.label}
-            >
-
-              <div
-                className="
+        return (
+          <Card key={stat.label}>
+            <div
+              className="
                   flex
                   items-start
                   justify-between
                 "
-              >
-
-                <div>
-
-                  <p
-                    className="
+            >
+              <div>
+                <p
+                  className="
                       text-sm
                       text-slate-400
                     "
-                  >
+                >
+                  {stat.label}
+                </p>
 
-                    {stat.label}
-
-                  </p>
-
-                  <h3
-                    className="
+                <h3
+                  className="
                       mt-3
                       text-3xl
                       font-bold
                     "
-                  >
+                >
+                  {stat.value}
+                </h3>
+              </div>
 
-                    {stat.value}
-
-                  </h3>
-
-                </div>
-
-                <div
-                  className="
+              <div
+                className="
                     rounded-xl
 
                     bg-primary/10
@@ -131,24 +90,13 @@ export default function StatsGrid() {
 
                     text-primary
                   "
-                >
-
-                  <Icon size={22} />
-
-                </div>
-
+              >
+                <Icon size={22} />
               </div>
-
-            </Card>
-
-          );
-
-        })
-
-      }
-
+            </div>
+          </Card>
+        )
+      })}
     </div>
-
-  );
-
+  )
 }

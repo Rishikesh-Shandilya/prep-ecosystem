@@ -1,64 +1,46 @@
 import {
-  LayoutDashboard,
-  CalendarDays,
-  Brain,
   BarChart3,
-  BookOpen
-}
-from "lucide-react";
-
+  BookOpen,
+  Brain,
+  CalendarDays,
+  LayoutDashboard
+} from "lucide-react"
 
 const navItems = [
-
   {
-
     label: "Dashboard",
 
     icon: LayoutDashboard
-
   },
 
   {
-
     label: "Planner",
 
     icon: CalendarDays
-
   },
 
   {
-
     label: "Revisions",
 
     icon: Brain
-
   },
 
   {
-
     label: "Analytics",
 
     icon: BarChart3
-
   },
 
   {
-
     label: "Subjects",
 
     icon: BookOpen
-
   }
-
-];
-
+]
 
 export default function Sidebar() {
-
   return (
-
     <aside
-
       className="
         hidden
         lg:flex
@@ -79,27 +61,21 @@ export default function Sidebar() {
 
         backdrop-blur-xl
       "
-
     >
-
       <div
         className="
           px-6
           py-8
         "
       >
-
         <h1
           className="
             text-2xl
             font-bold
           "
         >
-
           Prep Ecosystem
-
         </h1>
-
       </div>
 
       <nav
@@ -111,21 +87,13 @@ export default function Sidebar() {
           px-4
         "
       >
+        {navItems.map((item) => {
+          const Icon = item.icon
 
-        {
-
-          navItems.map((item) => {
-
-            const Icon =
-              item.icon;
-
-            return (
-
-              <button
-
-                key={item.label}
-
-                className="
+          return (
+            <button
+              key={item.label}
+              className="
                   flex
                   items-center
                   gap-3
@@ -143,25 +111,14 @@ export default function Sidebar() {
                   hover:bg-primary
                   hover:text-white
                 "
+            >
+              <Icon size={20} />
 
-              >
-
-                <Icon size={20} />
-
-                {item.label}
-
-              </button>
-
-            );
-
-          })
-
-        }
-
+              {item.label}
+            </button>
+          )
+        })}
       </nav>
-
     </aside>
-
-  );
-
+  )
 }

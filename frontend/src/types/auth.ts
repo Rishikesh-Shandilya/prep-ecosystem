@@ -1,20 +1,15 @@
 export interface User {
+  id: string
 
-  id: string;
+  name: string
 
-  name: string;
+  email: string
 
-  email: string;
-
-  avatar?: string;
-
+  avatar?: string
 }
 
-
 export interface AuthResponse {
+  token: string
 
-  token: string;
-
-  user: User;
-
+  user: User
 }

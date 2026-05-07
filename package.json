@@ -1,0 +1,12 @@
+{
+  "name": "prep-ecosystem",
+  "private": true,
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": [
+      "prettier --write"
+    ]
+  },
+  "devDependencies": {
+    "lint-staged": "^17.0.2"
+  }
+}

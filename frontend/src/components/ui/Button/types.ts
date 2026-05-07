@@ -1,26 +1,9 @@
-import {
-  ButtonHTMLAttributes
-}
-from "react";
+import { ButtonHTMLAttributes } from "react"
 
+export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+  variant?: "primary" | "secondary" | "outline" | "ghost" | "danger"
 
-export interface ButtonProps
-extends ButtonHTMLAttributes<
-  HTMLButtonElement
-> {
+  size?: "sm" | "md" | "lg"
 
-  variant?:
-    | "primary"
-    | "secondary"
-    | "outline"
-    | "ghost"
-    | "danger";
-
-  size?:
-    | "sm"
-    | "md"
-    | "lg";
-
-  isLoading?: boolean;
-
+  isLoading?: boolean
 }

@@ -1,18 +1,9 @@
-import clsx from "clsx";
+import clsx from "clsx"
+import { Loader2 } from "lucide-react"
 
-import {
-  Loader2
-}
-from "lucide-react";
-
-import type {
-  ButtonProps
-}
-from "./types";
-
+import type { ButtonProps } from "./types"
 
 const variantClasses = {
-
   primary: `
     bg-primary
     text-white
@@ -48,12 +39,9 @@ const variantClasses = {
 
     hover:opacity-90
   `
-
-};
-
+}
 
 const sizeClasses = {
-
   sm: `
     h-9
     px-4
@@ -71,12 +59,9 @@ const sizeClasses = {
     px-6
     text-base
   `
-
-};
-
+}
 
 export default function Button({
-
   children,
 
   className,
@@ -90,15 +75,10 @@ export default function Button({
   disabled,
 
   ...props
-
 }: ButtonProps) {
-
   return (
-
     <button
-
       className={clsx(
-
         `
           inline-flex
           items-center
@@ -121,34 +101,13 @@ export default function Button({
         sizeClasses[size],
 
         className
-
       )}
-
-      disabled={
-        disabled || isLoading
-      }
-
+      disabled={disabled || isLoading}
       {...props}
-
     >
-
-      {
-
-        isLoading && (
-
-          <Loader2
-            size={18}
-            className="animate-spin"
-          />
-
-        )
-
-      }
+      {isLoading && <Loader2 size={18} className="animate-spin" />}
 
       {children}
-
     </button>
-
-  );
-
+  )
 }

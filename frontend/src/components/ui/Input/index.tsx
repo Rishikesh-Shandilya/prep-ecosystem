@@ -1,13 +1,8 @@
-import clsx from "clsx";
+import clsx from "clsx"
 
-import type{
-  InputProps
-}
-from "./types";
-
+import type { InputProps } from "./types"
 
 export default function Input({
-
   label,
 
   error,
@@ -15,11 +10,8 @@ export default function Input({
   className,
 
   ...props
-
 }: InputProps) {
-
   return (
-
     <div
       className="
         flex
@@ -27,30 +19,19 @@ export default function Input({
         gap-2
       "
     >
-
-      {
-
-        label && (
-
-          <label
-            className="
+      {label && (
+        <label
+          className="
               text-sm
               font-medium
             "
-          >
-
-            {label}
-
-          </label>
-
-        )
-
-      }
+        >
+          {label}
+        </label>
+      )}
 
       <input
-
         className={clsx(
-
           `
             h-12
             w-full
@@ -76,39 +57,25 @@ export default function Input({
           `,
 
           error &&
-          `
+            `
             border-danger
           `,
 
           className
-
         )}
-
         {...props}
-
       />
 
-      {
-
-        error && (
-
-          <p
-            className="
+      {error && (
+        <p
+          className="
               text-sm
               text-danger
             "
-          >
-
-            {error}
-
-          </p>
-
-        )
-
-      }
-
+        >
+          {error}
+        </p>
+      )}
     </div>
-
-  );
-
+  )
 }

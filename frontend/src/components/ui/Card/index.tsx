@@ -1,27 +1,17 @@
-import clsx from "clsx";
+import clsx from "clsx"
 
-import type{
-  CardProps
-}
-from "./types";
-
+import type { CardProps } from "./types"
 
 export default function Card({
-
   children,
 
   className,
 
   ...props
-
 }: CardProps) {
-
   return (
-
     <div
-
       className={clsx(
-
         `
           rounded-2xl
 
@@ -38,17 +28,10 @@ export default function Card({
         `,
 
         className
-
       )}
-
       {...props}
-
     >
-
       {children}
-
     </div>
-
-  );
-
+  )
 }

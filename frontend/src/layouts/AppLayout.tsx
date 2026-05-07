@@ -1,22 +1,12 @@
-import Sidebar from "../components/shared/Sidebar";
-import Navbar from "../components/shared/Navbar";
-
+import Navbar from "../components/shared/Navbar"
+import Sidebar from "../components/shared/Sidebar"
 
 interface Props {
-
-  children: React.ReactNode;
-
+  children: React.ReactNode
 }
 
-
-export default function AppLayout({
-
-  children
-
-}: Props) {
-
+export default function AppLayout({ children }: Props) {
   return (
-
     <div
       className="
         min-h-screen
@@ -24,7 +14,6 @@ export default function AppLayout({
         text-foreground
       "
     >
-
       <Sidebar />
 
       <div
@@ -32,7 +21,6 @@ export default function AppLayout({
           lg:pl-72
         "
       >
-
         <Navbar />
 
         <main
@@ -42,15 +30,9 @@ export default function AppLayout({
             lg:px-8
           "
         >
-
           {children}
-
         </main>
-
       </div>
-
     </div>
-
-  );
-
+  )
 }

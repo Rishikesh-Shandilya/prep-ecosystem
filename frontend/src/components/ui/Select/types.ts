@@ -1,22 +1,15 @@
 export interface SelectOption {
+  label: string
 
-  label: string;
-
-  value: string;
-
+  value: string
 }
 
-
 export interface SelectProps {
+  label?: string
 
-  label?: string;
+  options: SelectOption[]
 
-  options: SelectOption[];
+  value?: string
 
-  value?: string;
-
-  onChange: (
-    value: string
-  ) => void;
-
+  onChange: (value: string) => void
 }

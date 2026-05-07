@@ -1,16 +1,9 @@
-import Card
-from "../../../../components/ui/Card";
-
-import Button
-from "../../../../components/ui/Button";
-
+import Button from "../../../../components/ui/Button"
+import Card from "../../../../components/ui/Card"
 
 export default function RevisionQueueCard() {
-
   return (
-
     <Card>
-
       <div
         className="
           flex
@@ -18,18 +11,14 @@ export default function RevisionQueueCard() {
           justify-between
         "
       >
-
         <div>
-
           <h3
             className="
               text-xl
               font-semibold
             "
           >
-
             Revision Queue
-
           </h3>
 
           <p
@@ -38,24 +27,12 @@ export default function RevisionQueueCard() {
               text-slate-400
             "
           >
-
-            You have 18 topics
-            pending revision.
-
+            You have 18 topics pending revision.
           </p>
-
         </div>
 
-        <Button>
-
-          Start Revising
-
-        </Button>
-
+        <Button>Start Revising</Button>
       </div>
-
     </Card>
-
-  );
-
+  )
 }

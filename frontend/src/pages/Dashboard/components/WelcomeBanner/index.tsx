@@ -1,17 +1,12 @@
-import Card
-from "../../../../components/ui/Card";
-
+import Card from "../../../../components/ui/Card"
 
 export default function WelcomeBanner() {
-
   return (
-
     <Card
       className="
         overflow-hidden
       "
     >
-
       <div
         className="
           flex
@@ -23,9 +18,7 @@ export default function WelcomeBanner() {
           lg:justify-between
         "
       >
-
         <div>
-
           <h2
             className="
               text-3xl
@@ -33,11 +26,9 @@ export default function WelcomeBanner() {
               leading-tight
             "
           >
-
             Continue Your
             <br />
             Preparation Journey
-
           </h2>
 
           <p
@@ -47,14 +38,8 @@ export default function WelcomeBanner() {
               text-slate-400
             "
           >
-
-            Stay consistent,
-            revise smartly,
-            and achieve your
-            target exam goals.
-
+            Stay consistent, revise smartly, and achieve your target exam goals.
           </p>
-
         </div>
 
         <div
@@ -70,16 +55,13 @@ export default function WelcomeBanner() {
             py-5
           "
         >
-
           <p
             className="
               text-sm
               text-slate-400
             "
           >
-
             Daily Goal
-
           </p>
 
           <h3
@@ -89,17 +71,10 @@ export default function WelcomeBanner() {
               font-bold
             "
           >
-
             4 hrs
-
           </h3>
-
         </div>
-
       </div>
-
     </Card>
-
-  );
-
+  )
 }

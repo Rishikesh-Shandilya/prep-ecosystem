@@ -1,9 +1,7 @@
 export interface PageHeaderProps {
+  title: string
 
-  title: string;
+  description?: string
 
-  description?: string;
-
-  actions?: React.ReactNode;
-
+  actions?: React.ReactNode
 }

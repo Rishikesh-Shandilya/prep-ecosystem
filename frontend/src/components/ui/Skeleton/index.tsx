@@ -1,25 +1,13 @@
-import clsx from "clsx";
-
+import clsx from "clsx"
 
 interface Props {
-
-  className?: string;
-
+  className?: string
 }
 
-
-export default function Skeleton({
-
-  className
-
-}: Props) {
-
+export default function Skeleton({ className }: Props) {
   return (
-
     <div
-
       className={clsx(
-
         `
           animate-pulse
 
@@ -29,11 +17,7 @@ export default function Skeleton({
         `,
 
         className
-
       )}
-
     />
-
-  );
-
+  )
 }
